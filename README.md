@@ -70,7 +70,7 @@ My current focus is on:
 
 ## Cosmic developer dashboard
 
-Explore the [interactive dashboard](./docs/index.html) with a language composition panel and a commit-by-commit timeline.
+Dashboard implementation: [open the cosmic dashboard source](https://github.com/denis991/denis991/blob/main/docs/index.html). Public interactive hosting will be linked here after GitHub Pages is enabled.
 
 ## GitHub activity
 
