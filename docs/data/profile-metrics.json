@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 2,
+  "source": "GitHub REST API",
+  "generatedAt": "2026-12-19T21:35:37.705Z",
+  "scope": {
+    "account": "denis991",
+    "visibility": "public",
+    "repositorySelection": "owned, non-fork, non-archived public repositories",
+    "languageMetric": "GitHub Linguist byte counts aggregated across selected repositories; not a measure of proficiency or time spent.",
+    "commitMetric": "Commits attributed by GitHub to the account's verified identity; up to 1,000 recent matches per repository.",
+    "commitLimit": "Commits whose author email is not linked to this GitHub account may be omitted.",
+    "automation": "Profile refresh bot commits are excluded from the authored commit feed."
+  },
+  "account": {
+    "login": "denis991",
+    "name": "deniska",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/225930021?v=4",
+    "profileUrl": "https://github.com/denis991",
+    "publicRepositories": 3,
+    "followers": 2,
+    "following": 2
+  },
+  "totals": {
+    "repositories": 3,
+    "stars": 0,
+    "forks": 0,
+    "openItems": 0,
+    "languageBytes": 324335,
+    "authoredCommits": 15
+  },
+  "repositories": [
+    {
+      "name": "denis991",
+      "url": "https://github.com/denis991/denis991",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2026-12-19T21:35:21Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "DigitRoller",
+      "url": "https://github.com/denis991/DigitRoller",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2025-08-11T18:58:46Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "MarkMirror",
+      "url": "https://github.com/denis991/MarkMirror",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2025-08-13T18:55:30Z",
+      "defaultBranch": "main"
+    }
+  ],
+  "languages": [
+    {
+      "name": "JavaScript",
+      "bytes": 240026,
+      "percentage": 74.01
+    },
+    {
+      "name": "HTML",
+      "bytes": 46137,
+      "percentage": 14.23
+    },
+    {
+      "name": "CSS",
+      "bytes": 38172,
+      "percentage": 11.77
+    }
+  ],
+  "repositoryLanguages": [
+    {
+      "repository": "denis991",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 2700
+        }
+      ]
+    },
+    {
+      "repository": "DigitRoller",
+      "languages": [
+        {
+          "name": "HTML",
+          "bytes": 14347
+        }
+      ]
+    },
+    {
+      "repository": "MarkMirror",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 237326
+        },
+        {
+          "name": "CSS",
+          "bytes": 38172
+        },
+        {
+          "name": "HTML",
+          "bytes": 31790
+        }
+      ]
+    }
+  ],
+  "commits": [
+    {
+      "sha": "aca658f200bdcb446bc33560b7a0613ae52435ee",
+      "shortSha": "aca658f",
+      "message": "ci: run dashboard refresh after workflow updates",
+      "date": "2026-12-19T21:35:21Z",
+      "url": "https://github.com/denis991/denis991/commit/aca658f200bdcb446bc33560b7a0613ae52435ee",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "9c0c004334d33bd2e97a0392cbd0acfe038ddae0",
+      "shortSha": "9c0c004",
+      "message": "feat: add cosmic profile dashboard",
+      "date": "2026-12-19T21:35:12Z",
+      "url": "https://github.com/denis991/denis991/commit/9c0c004334d33bd2e97a0392cbd0acfe038ddae0",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "ce5a5f2e8ae315b4b008479b4d256c8a9ad0e90a",
+      "shortSha": "ce5a5f2",
+      "message": "fix: avoid commits for unchanged profile metrics",
+      "date": "2026-12-19T21:25:58Z",
+      "url": "https://github.com/denis991/denis991/commit/ce5a5f2e8ae315b4b008479b4d256c8a9ad0e90a",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "fad2e72919fcd8467d1b93962391e0651df5228d",
+      "shortSha": "fad2e72",
+      "message": "fix: label GitHub open items accurately",
+      "date": "2026-12-19T21:25:43Z",
+      "url": "https://github.com/denis991/denis991/commit/fad2e72919fcd8467d1b93962391e0651df5228d",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "8bd2b162bf9ee4eeb03c54bdfbd8456c7ce869fc",
+      "shortSha": "8bd2b16",
+      "message": "docs: document profile data automation",
+      "date": "2026-12-19T21:25:34Z",
+      "url": "https://github.com/denis991/denis991/commit/8bd2b162bf9ee4eeb03c54bdfbd8456c7ce869fc",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "546e6f890987f13f1847be0cd30b1cae261f5e2d",
+      "shortSha": "546e6f8",
+      "message": "ci: schedule transparent profile metrics refresh",
+      "date": "2026-12-19T21:25:22Z",
+      "url": "https://github.com/denis991/denis991/commit/546e6f890987f13f1847be0cd30b1cae261f5e2d",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "2b6e77b7807e25a348c623ddd9826d75dfcb308a",
+      "shortSha": "2b6e77b",
+      "message": "build: add public profile metrics collector",
+      "date": "2026-12-19T21:25:16Z",
+      "url": "https://github.com/denis991/denis991/commit/2b6e77b7807e25a348c623ddd9826d75dfcb308a",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "38861aaa80b799078cf6eb5174e2470995723579",
+      "shortSha": "38861aa",
+      "message": "docs: replace account redirect with developer portfolio",
+      "date": "2026-12-19T21:25:07Z",
+      "url": "https://github.com/denis991/denis991/commit/38861aaa80b799078cf6eb5174e2470995723579",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "de794de203af98fca554ebe8bcececd2feccae9c",
+      "shortSha": "de794de",
+      "message": "first commit",
+      "date": "2025-10-09T11:41:38Z",
+      "url": "https://github.com/denis991/denis991/commit/de794de203af98fca554ebe8bcececd2feccae9c",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "9c9a549e4525ef0a5c35f5a6c243935b6ca5fd59",
+      "shortSha": "9c9a549",
+      "message": "Initial commit",
+      "date": "2025-10-09T11:39:33Z",
+      "url": "https://github.com/denis991/denis991/commit/9c9a549e4525ef0a5c35f5a6c243935b6ca5fd59",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "ef163837032f81e1c5d47e2bdf225f3f006e346f",
+      "shortSha": "ef16383",
+      "message": "Create README.md",
+      "date": "2025-08-12T14:31:29Z",
+      "url": "https://github.com/denis991/MarkMirror/commit/ef163837032f81e1c5d47e2bdf225f3f006e346f",
+      "repository": "MarkMirror",
+      "repositoryUrl": "https://github.com/denis991/MarkMirror"
+    },
+    {
+      "sha": "951c397e09af49a00519e20cac3b7aa407a5afb9",
+      "shortSha": "951c397",
+      "message": "Initial commit",
+      "date": "2025-08-12T14:29:56Z",
+      "url": "https://github.com/denis991/MarkMirror/commit/951c397e09af49a00519e20cac3b7aa407a5afb9",
+      "repository": "MarkMirror",
+      "repositoryUrl": "https://github.com/denis991/MarkMirror"
+    },
+    {
+      "sha": "ddd18622504a24d8e01015a63e5217523b18b0d6",
+      "shortSha": "ddd1862",
+      "message": "fix: preserve decimal part and padRight without affecting leading zeros",
+      "date": "2025-08-11T18:14:54Z",
+      "url": "https://github.com/denis991/DigitRoller/commit/ddd18622504a24d8e01015a63e5217523b18b0d6",
+      "repository": "DigitRoller",
+      "repositoryUrl": "https://github.com/denis991/DigitRoller"
+    },
+    {
+      "sha": "8238516d22e11f8a3bea46c0523bdfd542256b71",
+      "shortSha": "8238516",
+      "message": "Create index.html",
+      "date": "2025-08-11T17:40:22Z",
+      "url": "https://github.com/denis991/DigitRoller/commit/8238516d22e11f8a3bea46c0523bdfd542256b71",
+      "repository": "DigitRoller",
+      "repositoryUrl": "https://github.com/denis991/DigitRoller"
+    },
+    {
+      "sha": "c63591b7d27afc17ec08352b7f41ead01053d5c4",
+      "shortSha": "c63591b",
+      "message": "Initial commit",
+      "date": "2025-08-11T17:31:53Z",
+      "url": "https://github.com/denis991/DigitRoller/commit/c63591b7d27afc17ec08352b7f41ead01053d5c4",
+      "repository": "DigitRoller",
+      "repositoryUrl": "https://github.com/denis991/DigitRoller"
+    }
+  ]
+}
