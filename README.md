@@ -68,6 +68,10 @@ My current focus is on:
 - Building reusable tools around everyday development workflows.
 - Making project health visible through tests, releases and transparent automation.
 
+## Cosmic developer dashboard
+
+Explore the [interactive dashboard](./docs/index.html) with a language composition panel and a commit-by-commit timeline.
+
 ## GitHub activity
 
 <div align="center">
