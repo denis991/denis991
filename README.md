@@ -1,74 +1,91 @@
 <div align="center">
 
-# 🔄 Account Moved | Аккаунт переехал
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0f766e&height=190&section=header&text=Denis%20Gutsuliak&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Full-stack%20Developer%20%E2%80%A2%20Building%20useful%20web%20tools&descSize=15&descAlignY=66" width="100%" alt="Denis Gutsuliak — Full-stack Developer" />
 
-<img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
+<br/>
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-denis991-111827?style=for-the-badge&logo=github)](https://github.com/denis991)
+[![Website](https://img.shields.io/badge/Website-d9911.org-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://d9911.org)
+[![Telegram](https://img.shields.io/badge/Telegram-@d9911-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/d9911)
+[![X](https://img.shields.io/badge/X-@DenisG991-111111?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/DenisG991)
 
-## ⚠️ This account has been relocated
-
-### 👉 Please follow my new account:
-
-## **[@d9911](https://github.com/d9911)**
-
----
-
-## 🌟 About Me | Обо мне
-
-**Denis Gutsuliak** - Fullstack JavaScript Developer
-
-🚀 **Since 2018** - PHP  
-💻 **Since 2020** - JavaScript
-
-📍 **Location:** España  
-🌐 **Website:** [d9911.org](https://d9911.org)  
-💬 **Telegram:** [@d9911](https://t.me/d9911)  
-🐦 **Twitter:** [@DenisG991](https://twitter.com/DenisG991)
-
----
-
-## 🛠️ Tech Stack
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📫 All Activity Moved To
-
-<a href="https://github.com/d9911">
-  <img src="https://img.shields.io/badge/GitHub-@d9911-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-
-### 👇 Visit my active profile for:
-- ✅ Current projects
-- ✅ Latest repositories
-- ✅ Open source contributions
-- ✅ Contact information
-
----
-
-<div align="center">
-  
-### 🔗 **[GO TO NEW PROFILE → @d9911](https://github.com/d9911)**
-
-<img src="https://komarev.com/ghpvc/?username=denis991&style=for-the-badge&color=blue" alt="Profile views"/>
+**I turn practical problems into focused software.**
 
 </div>
 
 ---
 
-<sub>⚡ This account is no longer active. All new content is on [@d9911](https://github.com/d9911)</sub>
+## About
+
+I'm Denis, a full-stack developer based in Spain. I've worked with **PHP since 2018** and **JavaScript since 2020**.
+
+I enjoy building web applications and developer-focused tools: from shaping a clear interface to handling the data, application logic and details that make a product dependable.
+
+My current focus is on:
+
+- **Product-minded development** — useful features, clear workflows and maintainable code.
+- **Frontend engineering** — responsive interfaces and thoughtful interaction design.
+- **Backend and data** — APIs, validation, integrations and reliable data handling.
+- **Engineering quality** — testing, documentation, automation and steady iteration.
+
+## Selected work
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| [MarkMirror](https://github.com/denis991/MarkMirror) | A browser-based Markdown editor with live preview, split-pane workflow, themes and PWA support. | Existing project |
+| [DigitRoller](https://github.com/denis991/DigitRoller) | A project in the portfolio; details and current scope will be documented after a code review. | Under review |
+
+> I prefer showing working software and explaining the decisions behind it. Project descriptions will be expanded as each repository is audited and its current capabilities are verified.
+
+## Technology
+
+<div align="center">
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-20232A?style=flat-square&logo=php&logoColor=777BB4)
+![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat-square&logo=typescript&logoColor=3178C6)
+
+**Frontend & runtime**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-20232A?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Node.js](https://img.shields.io/badge/Node.js-20232A?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+
+**Tools & workflow**
+
+![Git](https://img.shields.io/badge/Git-20232A?style=flat-square&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/Docker-20232A?style=flat-square&logo=docker&logoColor=2496ED)
+![Markdown](https://img.shields.io/badge/Markdown-20232A?style=flat-square&logo=markdown&logoColor=white)
+
+</div>
+
+## What I'm building towards
+
+- Shipping small, complete products rather than disconnected demos.
+- Improving the quality and usability of existing projects.
+- Building reusable tools around everyday development workflows.
+- Making project health visible through tests, releases and transparent automation.
+
+## GitHub activity
+
+<div align="center">
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=denis991&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5eead4&icon_color=60a5fa&text_color=cbd5e1&rank_icon=github)](https://github.com/denis991)
+
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=denis991&layout=compact&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=cbd5e1)](https://github.com/denis991?tab=repositories)
+
+</div>
+
+<sub>These cards are generated by a third-party service and reflect its available GitHub data. They are not a measure of individual skill or productivity. A dedicated, self-hosted activity dashboard with documented metrics is planned separately.</sub>
+
+---
+
+<div align="center">
+
+**Good software is built one thoughtful iteration at a time.**
+
+[Explore my repositories](https://github.com/denis991?tab=repositories) · [Get in touch on Telegram](https://t.me/d9911)
 
 </div>
