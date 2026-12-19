@@ -38,7 +38,7 @@ const owned = repositories
     language: repo.language,
     stars: repo.stargazers_count,
     forks: repo.forks_count,
-    openIssues: repo.open_issues_count,
+    openItems: repo.open_issues_count,
     pushedAt: repo.pushed_at,
     defaultBranch: repo.default_branch,
   }))
@@ -53,6 +53,7 @@ const snapshot = {
     visibility: "public",
     repositorySelection: "owned, non-fork, non-archived repositories",
     note: "Repository metadata is not a measure of personal skill or productivity.",
+    openItemsNote: "GitHub's repository open_issues_count includes both issues and pull requests.",
   },
   account: {
     login: profile.login,
@@ -64,7 +65,7 @@ const snapshot = {
     repositories: owned.length,
     stars: owned.reduce((sum, repo) => sum + repo.stars, 0),
     forks: owned.reduce((sum, repo) => sum + repo.forks, 0),
-    openIssues: owned.reduce((sum, repo) => sum + repo.openIssues, 0),
+    openItems: owned.reduce((sum, repo) => sum + repo.openItems, 0),
   },
   repositories: owned,
 };
