@@ -46,7 +46,6 @@ const owned = repositories
 
 const snapshot = {
   schemaVersion: 1,
-  generatedAt: new Date().toISOString(),
   source: "GitHub REST API",
   scope: {
     account: owner,
@@ -80,8 +79,19 @@ try {
   if (error.code !== "ENOENT") throw error;
 }
 
+if (previous) {
+  const previousSnapshot = JSON.parse(previous);
+  delete previousSnapshot.generatedAt;
+
+  if (JSON.stringify(previousSnapshot) === JSON.stringify(snapshot)) {
+    console.log(`Public metrics are unchanged for ${owned.length} repositories; no snapshot commit is needed.`);
+    process.exit(0);
+  }
+}
+
+snapshot.generatedAt = new Date().toISOString();
 const next = `${JSON.stringify(snapshot, null, 2)}\n`;
 await writeFile(output, next, "utf8");
 
 console.log(`Collected public metadata for ${owned.length} owned repositories.`);
-console.log(`Snapshot ${previous === next ? "is unchanged" : "updated"}: ${output}`);
+console.log(`Metrics changed; updated snapshot: ${output}`);
