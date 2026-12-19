@@ -1,0 +1,45 @@
+name: Refresh profile data
+
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Collect public GitHub metrics
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: true
+
+      - name: Collect public repository metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: denis991
+        run: node scripts/refresh-profile.mjs
+
+      - name: Commit changed snapshot
+        run: |
+          git add docs/data/profile-metrics.json
+
+          if git diff --cached --quiet; then
+            echo "Public metrics are unchanged; no commit is needed."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh public metrics [automated]"
+          git push
