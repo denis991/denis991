@@ -1,6 +1,10 @@
 name: Refresh profile data
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "docs/data/profile-metrics.json"
   schedule:
     - cron: "17 8 * * *"
   workflow_dispatch:
