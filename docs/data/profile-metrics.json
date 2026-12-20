@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-20T22:22:42.394Z",
+  "generatedAt": "2026-12-20T22:26:42.913Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
@@ -26,7 +26,7 @@
     "forks": 0,
     "openItems": 0,
     "languageBytes": 330449,
-    "authoredCommits": 18,
+    "authoredCommits": 21,
     "activeCommitDays": 5
   },
   "repositories": [
@@ -38,13 +38,13 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-20T22:22:31Z",
+      "pushedAt": "2026-12-20T22:26:24Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "denis991",
-        "commits": 13,
+        "commits": 16,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-20T14:26:34Z",
+        "lastCommitAt": "2026-12-20T22:26:23Z",
         "activeDays": 3
       }
     },
@@ -140,6 +140,33 @@
     }
   ],
   "commits": [
+    {
+      "sha": "6c9ba940e5ad64104dc8d3804e01c5783299b3de",
+      "shortSha": "6c9ba94",
+      "message": "docs: define profile metrics sources and coverage contract",
+      "date": "2026-12-20T22:26:23Z",
+      "url": "https://github.com/denis991/denis991/commit/6c9ba940e5ad64104dc8d3804e01c5783299b3de",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "b68dcf1300401e8b4612cfc43f89f0a2177b5c8a",
+      "shortSha": "b68dcf1",
+      "message": "test: cover profile metrics aggregation and CSV escaping",
+      "date": "2026-12-20T22:26:22Z",
+      "url": "https://github.com/denis991/denis991/commit/b68dcf1300401e8b4612cfc43f89f0a2177b5c8a",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "0542f4f3a69b4f000dadfb417a0dc51e3661cb2f",
+      "shortSha": "0542f4f",
+      "message": "feat: extract deterministic profile analytics core",
+      "date": "2026-12-20T22:26:20Z",
+      "url": "https://github.com/denis991/denis991/commit/0542f4f3a69b4f000dadfb417a0dc51e3661cb2f",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
     {
       "sha": "4738d503fb1d5e6c92e0134c7ad3bc5cc15d9d73",
       "shortSha": "4738d50",
@@ -2796,9 +2823,9 @@
       },
       {
         "date": "2026-12-20",
-        "total": 2,
+        "total": 5,
         "byRepository": {
-          "denis991": 2
+          "denis991": 5
         }
       }
     ],
@@ -2949,9 +2976,9 @@
       },
       {
         "month": "2026-12",
-        "total": 11,
+        "total": 14,
         "byRepository": {
-          "denis991": 11,
+          "denis991": 14,
           "DigitRoller": 0,
           "MarkMirror": 0
         }
@@ -2960,9 +2987,9 @@
     "byRepository": [
       {
         "repository": "denis991",
-        "commits": 13,
+        "commits": 16,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-20T14:26:34Z",
+        "lastCommitAt": "2026-12-20T22:26:23Z",
         "activeDays": 3
       },
       {
