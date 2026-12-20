@@ -42,11 +42,16 @@ const commits=commitGroups.flat().filter(c=>c.date).sort((a,b)=>new Date(b.date)
 const byRepository=owned.map(r=>{const own=commits.filter(c=>c.repository===r.name);return {repository:r.name,commits:own.length,firstCommitAt:own.length?own[own.length-1].date:null,lastCommitAt:own.length?own[0].date:null,activeDays:new Set(own.map(c=>c.date.slice(0,10))).size};});
 const startDay=commits.length?new Date(commits[commits.length-1].date.slice(0,10)+"T00:00:00Z"):new Date();
 const endDay=new Date();endDay.setUTCHours(0,0,0,0);
+const countsByDay=new Map();
+for(const commit of commits){
+ const key=commit.date.slice(0,10);
+ if(!countsByDay.has(key))countsByDay.set(key,{});
+ const counts=countsByDay.get(key);
+ counts[commit.repository]=(counts[commit.repository]||0)+1;
+}
 const daily=[];
 for(let day=new Date(startDay);day<=endDay;day.setUTCDate(day.getUTCDate()+1)){
- const key=day.toISOString().slice(0,10),byRepo={};
- for(const r of owned)byRepo[r.name]=0;
- for(const c of commits)if(c.date.slice(0,10)===key)byRepo[c.repository]=(byRepo[c.repository]||0)+1;
+ const key=day.toISOString().slice(0,10),byRepo=countsByDay.get(key)||{};
  daily.push({date:key,total:Object.values(byRepo).reduce((a,b)=>a+b,0),byRepository:byRepo});
 }
 const monthKeys=[...new Set(daily.map(x=>x.date.slice(0,7)))];
