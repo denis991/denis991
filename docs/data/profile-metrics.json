@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-20T22:26:42.913Z",
+  "generatedAt": "2026-12-20T22:27:35.295Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
@@ -26,7 +26,7 @@
     "forks": 0,
     "openItems": 0,
     "languageBytes": 330449,
-    "authoredCommits": 21,
+    "authoredCommits": 25,
     "activeCommitDays": 5
   },
   "repositories": [
@@ -38,13 +38,13 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-20T22:26:24Z",
+      "pushedAt": "2026-12-20T22:27:03Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "denis991",
-        "commits": 16,
+        "commits": 20,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-20T22:26:23Z",
+        "lastCommitAt": "2026-12-20T22:27:03Z",
         "activeDays": 3
       }
     },
@@ -140,6 +140,42 @@
     }
   ],
   "commits": [
+    {
+      "sha": "b1f87e7e5c755f67bde82f5c4bc159e5916774c7",
+      "shortSha": "b1f87e7",
+      "message": "feat: export filtered authored commits to CSV on main",
+      "date": "2026-12-20T22:27:03Z",
+      "url": "https://github.com/denis991/denis991/commit/b1f87e7e5c755f67bde82f5c4bc159e5916774c7",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "58e5acc4d95ae9da807c9e4d47db2bcef9b1adee",
+      "shortSha": "58e5acc",
+      "message": "ci: run profile tests and publish collection summary on main",
+      "date": "2026-12-20T22:26:56Z",
+      "url": "https://github.com/denis991/denis991/commit/58e5acc4d95ae9da807c9e4d47db2bcef9b1adee",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "dcb659ffc3e4c6ce6abf1ce4ce2243167013e3d4",
+      "shortSha": "dcb659f",
+      "message": "test: reconcile profile aggregates against commit ledger on main",
+      "date": "2026-12-20T22:26:51Z",
+      "url": "https://github.com/denis991/denis991/commit/dcb659ffc3e4c6ce6abf1ce4ce2243167013e3d4",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "661b7db7cfa55701e6cc22c25b2cb99fa0866e1e",
+      "shortSha": "661b7db",
+      "message": "feat: harden profile collection and deduplicate activity on main",
+      "date": "2026-12-20T22:26:46Z",
+      "url": "https://github.com/denis991/denis991/commit/661b7db7cfa55701e6cc22c25b2cb99fa0866e1e",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
     {
       "sha": "6c9ba940e5ad64104dc8d3804e01c5783299b3de",
       "shortSha": "6c9ba94",
@@ -330,6 +366,12 @@
       "repositoryUrl": "https://github.com/denis991/DigitRoller"
     }
   ],
+  "collection": {
+    "repositoryInventoryComplete": true,
+    "repositoryInventoryPageLimit": 10000,
+    "commitHistoryLimitPerRepository": 1000,
+    "commitHistoryCappedRepositories": []
+  },
   "activity": {
     "timezone": "UTC",
     "daily": [
@@ -2823,9 +2865,9 @@
       },
       {
         "date": "2026-12-20",
-        "total": 5,
+        "total": 9,
         "byRepository": {
-          "denis991": 5
+          "denis991": 9
         }
       }
     ],
@@ -2976,9 +3018,9 @@
       },
       {
         "month": "2026-12",
-        "total": 14,
+        "total": 18,
         "byRepository": {
-          "denis991": 14,
+          "denis991": 18,
           "DigitRoller": 0,
           "MarkMirror": 0
         }
@@ -2987,9 +3029,9 @@
     "byRepository": [
       {
         "repository": "denis991",
-        "commits": 16,
+        "commits": 20,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-20T22:26:23Z",
+        "lastCommitAt": "2026-12-20T22:27:03Z",
         "activeDays": 3
       },
       {
