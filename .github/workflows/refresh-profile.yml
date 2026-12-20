@@ -26,6 +26,8 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: true
+      - name: Run collector unit tests
+        run: node --test scripts/*.test.mjs
       - name: Collect dashboard dataset
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -33,6 +35,26 @@ jobs:
         run: node scripts/refresh-profile.mjs
       - name: Validate generated metrics
         run: node scripts/validate-profile-metrics.mjs
+      - name: Write workflow summary
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile } from "node:fs/promises";
+          import { appendFile } from "node:fs/promises";
+          const data = JSON.parse(await readFile("docs/data/profile-metrics.json", "utf8"));
+          const lines = [
+            "## Profile data refresh",
+            "",
+            "- Repositories: **" + data.totals.repositories + "**",
+            "- Attributed commits in collected window: **" + data.totals.authoredCommits + "**",
+            "- Languages: **" + data.languages.length + "**",
+            "- Daily rows: **" + data.activity.daily.length + "**",
+            "- Snapshot generated: " + data.generatedAt,
+            "- Repositories at the 1,000-commit API cap: **" + data.collection.commitHistoryCappedRepositories.length + "**",
+            "",
+            "Commit counts are bounded API observations, not a complete lifetime ledger."
+          ];
+          await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+          NODE
       - name: Commit changed snapshot
         run: |
           git add docs/data/profile-metrics.json
