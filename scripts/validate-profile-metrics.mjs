@@ -34,6 +34,17 @@ for (const day of data.activity?.daily || []) {
   const sum = Object.values(day.byRepository || {}).reduce((a, b) => a + b, 0);
   assert(sum === day.total, `Daily total mismatch for ${day.date}`);
 }
+const dailyTotal = (data.activity?.daily || []).reduce((sum, day) => sum + day.total, 0);
+const monthlyTotal = (data.activity?.monthly || []).reduce((sum, month) => sum + month.total, 0);
+assert(dailyTotal === data.commits.length, "Daily aggregates do not reconcile to the commit ledger.");
+assert(monthlyTotal === data.commits.length, "Monthly aggregates do not reconcile to the commit ledger.");
+const commitsByRepository = new Map();
+for (const commit of data.commits || []) commitsByRepository.set(commit.repository, (commitsByRepository.get(commit.repository) || 0) + 1);
+for (const item of data.activity?.byRepository || []) assert(item.commits === (commitsByRepository.get(item.repository) || 0), "Repository commit total mismatch: " + item.repository);
+const languagePercentage = (data.languages || []).reduce((sum, item) => sum + item.percentage, 0);
+if (languageBytes > 0) assert(Math.abs(languagePercentage - 100) <= 0.1, "Language percentages must sum to 100% (±0.1).");
+assert(data.collection?.repositoryInventoryComplete === true, "Repository inventory must be marked complete.");
+assert(Array.isArray(data.collection?.commitHistoryCappedRepositories), "Commit history cap metadata is required.");
 for (const month of data.activity?.monthly || []) {
   const sum = Object.values(month.byRepository || {}).reduce((a, b) => a + b, 0);
   assert(sum === month.total, `Monthly total mismatch for ${month.month}`);
