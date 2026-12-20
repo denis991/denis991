@@ -31,6 +31,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_OWNER: denis991
         run: node scripts/refresh-profile.mjs
+      - name: Validate generated metrics
+        run: node scripts/validate-profile-metrics.mjs
       - name: Commit changed snapshot
         run: |
           git add docs/data/profile-metrics.json

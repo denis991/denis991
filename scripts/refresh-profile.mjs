@@ -39,8 +39,25 @@ const commitGroups=await Promise.all(owned.map(async r=>{
  }));
 }));
 const commits=commitGroups.flat().filter(c=>c.date).sort((a,b)=>new Date(b.date)-new Date(a.date));
+const byRepository=owned.map(r=>{const own=commits.filter(c=>c.repository===r.name);return {repository:r.name,commits:own.length,firstCommitAt:own.length?own[own.length-1].date:null,lastCommitAt:own.length?own[0].date:null,activeDays:new Set(own.map(c=>c.date.slice(0,10))).size};});
+const startDay=commits.length?new Date(commits[commits.length-1].date.slice(0,10)+"T00:00:00Z"):new Date();
+const endDay=new Date();endDay.setUTCHours(0,0,0,0);
+const countsByDay=new Map();
+for(const commit of commits){
+ const key=commit.date.slice(0,10);
+ if(!countsByDay.has(key))countsByDay.set(key,{});
+ const counts=countsByDay.get(key);
+ counts[commit.repository]=(counts[commit.repository]||0)+1;
+}
+const daily=[];
+for(let day=new Date(startDay);day<=endDay;day.setUTCDate(day.getUTCDate()+1)){
+ const key=day.toISOString().slice(0,10),byRepo=countsByDay.get(key)||{};
+ daily.push({date:key,total:Object.values(byRepo).reduce((a,b)=>a+b,0),byRepository:byRepo});
+}
+const monthKeys=[...new Set(daily.map(x=>x.date.slice(0,7)))];
+const monthly=monthKeys.map(month=>{const rows=daily.filter(x=>x.date.startsWith(month)),byRepo={};for(const r of owned)byRepo[r.name]=rows.reduce((s,d)=>s+(d.byRepository[r.name]||0),0);return {month,total:rows.reduce((s,d)=>s+d.total,0),byRepository:byRepo};});
 const snapshot={
- schemaVersion:2,source:"GitHub REST API",generatedAt:new Date().toISOString(),
+ schemaVersion:3,source:"GitHub REST API",generatedAt:new Date().toISOString(),
  scope:{
   account:owner,visibility:"public",repositorySelection:"owned, non-fork, non-archived public repositories",
   languageMetric:"GitHub Linguist byte counts aggregated across selected repositories; not a measure of proficiency or time spent.",
@@ -49,8 +66,9 @@ const snapshot={
   automation:"Profile refresh bot commits are excluded from the authored commit feed."
  },
  account:{login:profile.login,name:profile.name,avatarUrl:profile.avatar_url,profileUrl:profile.html_url,publicRepositories:profile.public_repos,followers:profile.followers,following:profile.following},
- totals:{repositories:owned.length,stars:owned.reduce((s,r)=>s+r.stars,0),forks:owned.reduce((s,r)=>s+r.forks,0),openItems:owned.reduce((s,r)=>s+r.openItems,0),languageBytes:bytes,authoredCommits:commits.length},
- repositories:owned,languages,repositoryLanguages,commits
+ totals:{repositories:owned.length,stars:owned.reduce((s,r)=>s+r.stars,0),forks:owned.reduce((s,r)=>s+r.forks,0),openItems:owned.reduce((s,r)=>s+r.openItems,0),languageBytes:bytes,authoredCommits:commits.length,activeCommitDays:daily.filter(d=>d.total>0).length},
+ repositories:owned.map(r=>({...r,activity:byRepository.find(x=>x.repository===r.name)})),languages,repositoryLanguages,commits,
+ activity:{timezone:"UTC",daily,monthly,byRepository,coverage:{from:daily[0]?.date||null,to:daily[daily.length-1]?.date||null,commitLimitPerRepository:1000,zeroActivityDaysIncluded:true}}
 };
 const output=resolve("docs/data/profile-metrics.json");await mkdir(dirname(output),{recursive:true});
 let previous=null;try{previous=JSON.parse(await readFile(output,"utf8"))}catch(e){if(e.code!=="ENOENT")throw e}
