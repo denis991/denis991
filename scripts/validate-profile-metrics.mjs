@@ -30,7 +30,7 @@ const languageBytes = (data.languages || []).reduce((sum, item) => sum + item.by
 assert(languageBytes === data.totals?.languageBytes, "Language byte total does not match language rows.");
 
 for (const day of data.activity?.daily || []) {
-  assert(/^\\d{4}-\\d{2}-\\d{2}$/.test(day.date), `Invalid daily date: ${day.date}`);
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(day.date), `Invalid daily date: ${day.date}`);
   const sum = Object.values(day.byRepository || {}).reduce((a, b) => a + b, 0);
   assert(sum === day.total, `Daily total mismatch for ${day.date}`);
 }
