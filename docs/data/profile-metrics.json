@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-19T21:36:12.719Z",
+  "generatedAt": "2026-12-20T14:26:25.826Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
@@ -25,8 +25,9 @@
     "stars": 0,
     "forks": 0,
     "openItems": 0,
-    "languageBytes": 324335,
-    "authoredCommits": 16
+    "languageBytes": 325961,
+    "authoredCommits": 17,
+    "activeCommitDays": 5
   },
   "repositories": [
     {
@@ -37,8 +38,15 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-19T21:36:01Z",
-      "defaultBranch": "main"
+      "pushedAt": "2026-12-20T14:26:15Z",
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "denis991",
+        "commits": 12,
+        "firstCommitAt": "2025-10-09T11:39:33Z",
+        "lastCommitAt": "2026-12-20T14:26:14Z",
+        "activeDays": 3
+      }
     },
     {
       "name": "DigitRoller",
@@ -49,7 +57,14 @@
       "forks": 0,
       "openItems": 0,
       "pushedAt": "2025-08-11T18:58:46Z",
-      "defaultBranch": "main"
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "DigitRoller",
+        "commits": 3,
+        "firstCommitAt": "2025-08-11T17:31:53Z",
+        "lastCommitAt": "2025-08-11T18:14:54Z",
+        "activeDays": 1
+      }
     },
     {
       "name": "MarkMirror",
@@ -60,24 +75,31 @@
       "forks": 0,
       "openItems": 0,
       "pushedAt": "2025-08-13T18:55:30Z",
-      "defaultBranch": "main"
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "MarkMirror",
+        "commits": 2,
+        "firstCommitAt": "2025-08-12T14:29:56Z",
+        "lastCommitAt": "2025-08-12T14:31:29Z",
+        "activeDays": 1
+      }
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 240026,
-      "percentage": 74.01
+      "bytes": 241652,
+      "percentage": 74.14
     },
     {
       "name": "HTML",
       "bytes": 46137,
-      "percentage": 14.23
+      "percentage": 14.15
     },
     {
       "name": "CSS",
       "bytes": 38172,
-      "percentage": 11.77
+      "percentage": 11.71
     }
   ],
   "repositoryLanguages": [
@@ -86,7 +108,7 @@
       "languages": [
         {
           "name": "JavaScript",
-          "bytes": 2700
+          "bytes": 4326
         }
       ]
     },
@@ -118,6 +140,15 @@
     }
   ],
   "commits": [
+    {
+      "sha": "1c27e7e6baa41fede3d31b54824cb20209a8741e",
+      "shortSha": "1c27e7e",
+      "message": "feat: add per-repository commit analytics and dashboard filters (#2)",
+      "date": "2026-12-20T14:26:14Z",
+      "url": "https://github.com/denis991/denis991/commit/1c27e7e6baa41fede3d31b54824cb20209a8741e",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
     {
       "sha": "7e39a23f4b45757facb4edaa5cc46691d62734ed",
       "shortSha": "7e39a23",
@@ -262,5 +293,2689 @@
       "repository": "DigitRoller",
       "repositoryUrl": "https://github.com/denis991/DigitRoller"
     }
-  ]
+  ],
+  "activity": {
+    "timezone": "UTC",
+    "daily": [
+      {
+        "date": "2025-08-11",
+        "total": 3,
+        "byRepository": {
+          "DigitRoller": 3
+        }
+      },
+      {
+        "date": "2025-08-12",
+        "total": 2,
+        "byRepository": {
+          "MarkMirror": 2
+        }
+      },
+      {
+        "date": "2025-08-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-08-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-09-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-09",
+        "total": 2,
+        "byRepository": {
+          "denis991": 2
+        }
+      },
+      {
+        "date": "2025-10-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-10-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-11-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2025-12-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-01-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-02-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-03-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-04-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-05-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-06-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-07-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-08-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-09-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-10-31",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-19",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-20",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-21",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-22",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-23",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-24",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-25",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-26",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-27",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-28",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-29",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-11-30",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-01",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-02",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-03",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-04",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-05",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-06",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-07",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-08",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-09",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-10",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-11",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-12",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-14",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-15",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-16",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-17",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-18",
+        "total": 0,
+        "byRepository": {}
+      },
+      {
+        "date": "2026-12-19",
+        "total": 9,
+        "byRepository": {
+          "denis991": 9
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "total": 1,
+        "byRepository": {
+          "denis991": 1
+        }
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2025-08",
+        "total": 5,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 3,
+          "MarkMirror": 2
+        }
+      },
+      {
+        "month": "2025-09",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2025-10",
+        "total": 2,
+        "byRepository": {
+          "denis991": 2,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2025-11",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2025-12",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-01",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-02",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-03",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-04",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-05",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-06",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-07",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-08",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-09",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-10",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-11",
+        "total": 0,
+        "byRepository": {
+          "denis991": 0,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      },
+      {
+        "month": "2026-12",
+        "total": 10,
+        "byRepository": {
+          "denis991": 10,
+          "DigitRoller": 0,
+          "MarkMirror": 0
+        }
+      }
+    ],
+    "byRepository": [
+      {
+        "repository": "denis991",
+        "commits": 12,
+        "firstCommitAt": "2025-10-09T11:39:33Z",
+        "lastCommitAt": "2026-12-20T14:26:14Z",
+        "activeDays": 3
+      },
+      {
+        "repository": "DigitRoller",
+        "commits": 3,
+        "firstCommitAt": "2025-08-11T17:31:53Z",
+        "lastCommitAt": "2025-08-11T18:14:54Z",
+        "activeDays": 1
+      },
+      {
+        "repository": "MarkMirror",
+        "commits": 2,
+        "firstCommitAt": "2025-08-12T14:29:56Z",
+        "lastCommitAt": "2025-08-12T14:31:29Z",
+        "activeDays": 1
+      }
+    ],
+    "coverage": {
+      "from": "2025-08-11",
+      "to": "2026-12-20",
+      "commitLimitPerRepository": 1000,
+      "zeroActivityDaysIncluded": true
+    }
+  }
 }
