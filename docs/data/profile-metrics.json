@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-20T22:27:35.295Z",
+  "generatedAt": "2026-12-21T17:55:16.708Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
@@ -16,20 +16,56 @@
     "name": "deniska",
     "avatarUrl": "https://avatars.githubusercontent.com/u/225930021?v=4",
     "profileUrl": "https://github.com/denis991",
-    "publicRepositories": 3,
+    "publicRepositories": 8,
     "followers": 2,
     "following": 2
   },
   "totals": {
-    "repositories": 3,
+    "repositories": 8,
     "stars": 0,
     "forks": 0,
     "openItems": 0,
-    "languageBytes": 330449,
-    "authoredCommits": 25,
+    "languageBytes": 337709,
+    "authoredCommits": 86,
     "activeCommitDays": 5
   },
   "repositories": [
+    {
+      "name": "A11yProof",
+      "url": "https://github.com/denis991/A11yProof",
+      "description": "Automated web accessibility auditing toolkit for detecting WCAG violations and improving inclusive user experiences.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2026-12-20T22:54:23Z",
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "A11yProof",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:37:14Z",
+        "lastCommitAt": "2026-12-20T22:54:23Z",
+        "activeDays": 1
+      }
+    },
+    {
+      "name": "CertScope",
+      "url": "https://github.com/denis991/CertScope",
+      "description": "Inspect TLS certificates, DNS security, and HTTP security headers to identify domain configuration weaknesses.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2026-12-20T22:54:25Z",
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "CertScope",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:37:40Z",
+        "lastCommitAt": "2026-12-20T22:54:24Z",
+        "activeDays": 1
+      }
+    },
     {
       "name": "denis991",
       "url": "https://github.com/denis991/denis991",
@@ -38,7 +74,7 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-20T22:27:03Z",
+      "pushedAt": "2026-12-20T22:27:36Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "denis991",
@@ -56,14 +92,14 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2025-08-11T18:58:46Z",
+      "pushedAt": "2026-12-20T22:30:01Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "DigitRoller",
-        "commits": 3,
+        "commits": 4,
         "firstCommitAt": "2025-08-11T17:31:53Z",
-        "lastCommitAt": "2025-08-11T18:14:54Z",
-        "activeDays": 1
+        "lastCommitAt": "2026-12-20T22:30:00Z",
+        "activeDays": 2
       }
     },
     {
@@ -83,32 +119,94 @@
         "lastCommitAt": "2025-08-12T14:31:29Z",
         "activeDays": 1
       }
+    },
+    {
+      "name": "PDFScope",
+      "url": "https://github.com/denis991/PDFScope",
+      "description": "Inspect PDF internals, metadata, embedded resources, digital signatures, and document compliance characteristics.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2026-12-20T22:54:27Z",
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "PDFScope",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:38:03Z",
+        "lastCommitAt": "2026-12-20T22:54:27Z",
+        "activeDays": 1
+      }
+    },
+    {
+      "name": "ReplayForge",
+      "url": "https://github.com/denis991/ReplayForge",
+      "description": "Record, replay, and inspect HTTP interactions to build deterministic tests without relying on live external services.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2026-12-20T22:54:19Z",
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "ReplayForge",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:36:29Z",
+        "lastCommitAt": "2026-12-20T22:54:19Z",
+        "activeDays": 1
+      }
+    },
+    {
+      "name": "SchemaSleuth",
+      "url": "https://github.com/denis991/SchemaSleuth",
+      "description": "Analyze database schema changes, detect risky migrations, and visualize structural differences across database versions.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "openItems": 0,
+      "pushedAt": "2026-12-20T22:54:21Z",
+      "defaultBranch": "main",
+      "activity": {
+        "repository": "SchemaSleuth",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:36:51Z",
+        "lastCommitAt": "2026-12-20T22:54:21Z",
+        "activeDays": 1
+      }
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 246140,
-      "percentage": 74.49
+      "bytes": 253400,
+      "percentage": 75.04
     },
     {
       "name": "HTML",
       "bytes": 46137,
-      "percentage": 13.96
+      "percentage": 13.66
     },
     {
       "name": "CSS",
       "bytes": 38172,
-      "percentage": 11.55
+      "percentage": 11.3
     }
   ],
   "repositoryLanguages": [
+    {
+      "repository": "A11yProof",
+      "languages": []
+    },
+    {
+      "repository": "CertScope",
+      "languages": []
+    },
     {
       "repository": "denis991",
       "languages": [
         {
           "name": "JavaScript",
-          "bytes": 8814
+          "bytes": 16074
         }
       ]
     },
@@ -137,9 +235,570 @@
           "bytes": 31790
         }
       ]
+    },
+    {
+      "repository": "PDFScope",
+      "languages": []
+    },
+    {
+      "repository": "ReplayForge",
+      "languages": []
+    },
+    {
+      "repository": "SchemaSleuth",
+      "languages": []
     }
   ],
   "commits": [
+    {
+      "sha": "1c1d8cfa9cafa20d20658e2315d48b3d3ab22338",
+      "shortSha": "1c1d8cf",
+      "message": "docs: redesign README to match portfolio presentation standard",
+      "date": "2026-12-20T22:54:27Z",
+      "url": "https://github.com/denis991/PDFScope/commit/1c1d8cfa9cafa20d20658e2315d48b3d3ab22338",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "4f1704aab71204cd0547db9f1a4b739550c3e60b",
+      "shortSha": "4f1704a",
+      "message": "docs: redesign README to match portfolio presentation standard",
+      "date": "2026-12-20T22:54:24Z",
+      "url": "https://github.com/denis991/CertScope/commit/4f1704aab71204cd0547db9f1a4b739550c3e60b",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "8920dbebb83392818f7d9ffff3f43dd52814caf3",
+      "shortSha": "8920dbe",
+      "message": "docs: redesign README to match portfolio presentation standard",
+      "date": "2026-12-20T22:54:23Z",
+      "url": "https://github.com/denis991/A11yProof/commit/8920dbebb83392818f7d9ffff3f43dd52814caf3",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "aa6f3cdaa53d7260cee6328166ce3a3968ca5b97",
+      "shortSha": "aa6f3cd",
+      "message": "docs: redesign README to match portfolio presentation standard",
+      "date": "2026-12-20T22:54:21Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/aa6f3cdaa53d7260cee6328166ce3a3968ca5b97",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "0cddc67f2bf67a0aadfc33b3cd42cfcaed055a6a",
+      "shortSha": "0cddc67",
+      "message": "docs: redesign README to match portfolio presentation standard",
+      "date": "2026-12-20T22:54:19Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/0cddc67f2bf67a0aadfc33b3cd42cfcaed055a6a",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "86634e6b8f4ae66536d2cd1e23e713c127696d89",
+      "shortSha": "86634e6",
+      "message": "docs: add project identity mark",
+      "date": "2026-12-20T22:53:30Z",
+      "url": "https://github.com/denis991/PDFScope/commit/86634e6b8f4ae66536d2cd1e23e713c127696d89",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "4b5462119b630019676c25672a471fd85cdb8778",
+      "shortSha": "4b54621",
+      "message": "docs: add project identity mark",
+      "date": "2026-12-20T22:53:28Z",
+      "url": "https://github.com/denis991/CertScope/commit/4b5462119b630019676c25672a471fd85cdb8778",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "337f355012f714e58746589bfc70be29613cce03",
+      "shortSha": "337f355",
+      "message": "docs: add project identity mark",
+      "date": "2026-12-20T22:53:26Z",
+      "url": "https://github.com/denis991/A11yProof/commit/337f355012f714e58746589bfc70be29613cce03",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "58dc1e51045b6da66da2c169d4369a8198139c67",
+      "shortSha": "58dc1e5",
+      "message": "docs: add project identity mark",
+      "date": "2026-12-20T22:53:24Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/58dc1e51045b6da66da2c169d4369a8198139c67",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "8161108d1f8f565cde07721b8735985f0ca833ef",
+      "shortSha": "8161108",
+      "message": "docs: add project identity mark",
+      "date": "2026-12-20T22:53:22Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/8161108d1f8f565cde07721b8735985f0ca833ef",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "82965e4ca7d40a01265625a48d95a6c8e9469e2c",
+      "shortSha": "82965e4",
+      "message": "docs: add conceptual product workflow illustration",
+      "date": "2026-12-20T22:53:14Z",
+      "url": "https://github.com/denis991/PDFScope/commit/82965e4ca7d40a01265625a48d95a6c8e9469e2c",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "1b9e0f00335b29da16855e10d71b96e58078064d",
+      "shortSha": "1b9e0f0",
+      "message": "docs: add conceptual product workflow illustration",
+      "date": "2026-12-20T22:53:12Z",
+      "url": "https://github.com/denis991/CertScope/commit/1b9e0f00335b29da16855e10d71b96e58078064d",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "75e7be5232214a54aa725702454797cf9eca563d",
+      "shortSha": "75e7be5",
+      "message": "docs: add conceptual product workflow illustration",
+      "date": "2026-12-20T22:53:10Z",
+      "url": "https://github.com/denis991/A11yProof/commit/75e7be5232214a54aa725702454797cf9eca563d",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "81cb37c1f56d534e01ecd0bdf950dfa3a96e499c",
+      "shortSha": "81cb37c",
+      "message": "docs: add conceptual product workflow illustration",
+      "date": "2026-12-20T22:53:08Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/81cb37c1f56d534e01ecd0bdf950dfa3a96e499c",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "a93cb3d876d860624c48af33a6b9d080a3fdade9",
+      "shortSha": "a93cb3d",
+      "message": "docs: add conceptual product workflow illustration",
+      "date": "2026-12-20T22:53:06Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/a93cb3d876d860624c48af33a6b9d080a3fdade9",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "aeae9ff8257be858e59840a11eca085327b21510",
+      "shortSha": "aeae9ff",
+      "message": "docs: keep README status in standard Markdown",
+      "date": "2026-12-20T22:47:03Z",
+      "url": "https://github.com/denis991/PDFScope/commit/aeae9ff8257be858e59840a11eca085327b21510",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "a5c547e5c85f3ac4917a0807db35f2f9bfad8a16",
+      "shortSha": "a5c547e",
+      "message": "docs: keep README status in standard Markdown",
+      "date": "2026-12-20T22:47:01Z",
+      "url": "https://github.com/denis991/CertScope/commit/a5c547e5c85f3ac4917a0807db35f2f9bfad8a16",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "6eec95cede9e6fe711348e3b287fcb8fc9710924",
+      "shortSha": "6eec95c",
+      "message": "docs: keep README status in standard Markdown",
+      "date": "2026-12-20T22:46:59Z",
+      "url": "https://github.com/denis991/A11yProof/commit/6eec95cede9e6fe711348e3b287fcb8fc9710924",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "2535cd7ba1500441f5805676fd364de0c7921e47",
+      "shortSha": "2535cd7",
+      "message": "docs: keep README status in standard Markdown",
+      "date": "2026-12-20T22:46:56Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/2535cd7ba1500441f5805676fd364de0c7921e47",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "5b8a4bb4da928fbd66c95a2d95244e78cf29225c",
+      "shortSha": "5b8a4bb",
+      "message": "docs: keep README status in standard Markdown",
+      "date": "2026-12-20T22:46:54Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/5b8a4bb4da928fbd66c95a2d95244e78cf29225c",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "9216795f6832bcc375d15100a81ef60731c7c214",
+      "shortSha": "9216795",
+      "message": "docs: improve project README and architecture overview",
+      "date": "2026-12-20T22:46:41Z",
+      "url": "https://github.com/denis991/PDFScope/commit/9216795f6832bcc375d15100a81ef60731c7c214",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "6644eca962478d21f42d63f5230bcb63e41d701f",
+      "shortSha": "6644eca",
+      "message": "docs: improve project README and architecture overview",
+      "date": "2026-12-20T22:46:39Z",
+      "url": "https://github.com/denis991/CertScope/commit/6644eca962478d21f42d63f5230bcb63e41d701f",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "a3c893472b05b8a0bc8174af7f542c693b29a608",
+      "shortSha": "a3c8934",
+      "message": "docs: improve project README and architecture overview",
+      "date": "2026-12-20T22:46:37Z",
+      "url": "https://github.com/denis991/A11yProof/commit/a3c893472b05b8a0bc8174af7f542c693b29a608",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "1cba85b35df41a87bb2e696c6eb910cc7c869bff",
+      "shortSha": "1cba85b",
+      "message": "docs: improve project README and architecture overview",
+      "date": "2026-12-20T22:46:35Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/1cba85b35df41a87bb2e696c6eb910cc7c869bff",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "65143e808060d435dfa0e040964843e98e16d78e",
+      "shortSha": "65143e8",
+      "message": "docs: improve project README and architecture overview",
+      "date": "2026-12-20T22:46:32Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/65143e808060d435dfa0e040964843e98e16d78e",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "6d67ffa47a2f50dcaf5b3450b7dac129b60876e6",
+      "shortSha": "6d67ffa",
+      "message": "docs: write PDFScope project overview",
+      "date": "2026-12-20T22:41:05Z",
+      "url": "https://github.com/denis991/PDFScope/commit/6d67ffa47a2f50dcaf5b3450b7dac129b60876e6",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "6c74f797118fead322c3432b2227a3ae27c598d6",
+      "shortSha": "6c74f79",
+      "message": "docs: write CertScope project overview",
+      "date": "2026-12-20T22:41:03Z",
+      "url": "https://github.com/denis991/CertScope/commit/6c74f797118fead322c3432b2227a3ae27c598d6",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "1cad4454e2803ab6371a37e8e7888bc33d6bb9c0",
+      "shortSha": "1cad445",
+      "message": "docs: add src/.gitkeep",
+      "date": "2026-12-20T22:40:53Z",
+      "url": "https://github.com/denis991/PDFScope/commit/1cad4454e2803ab6371a37e8e7888bc33d6bb9c0",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "103ec487e1466298e77e5d20bf590ee95615181b",
+      "shortSha": "103ec48",
+      "message": "docs: add docs/DEVELOPMENT.md",
+      "date": "2026-12-20T22:40:51Z",
+      "url": "https://github.com/denis991/PDFScope/commit/103ec487e1466298e77e5d20bf590ee95615181b",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "029dce12d40624c026f8ce84e8d9fe3a418240a2",
+      "shortSha": "029dce1",
+      "message": "docs: add docs/ARCHITECTURE.md",
+      "date": "2026-12-20T22:40:49Z",
+      "url": "https://github.com/denis991/PDFScope/commit/029dce12d40624c026f8ce84e8d9fe3a418240a2",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "3612599dc833dc8de997fcc9a59637628667e574",
+      "shortSha": "3612599",
+      "message": "docs: add docs/PRODUCT.md",
+      "date": "2026-12-20T22:40:47Z",
+      "url": "https://github.com/denis991/PDFScope/commit/3612599dc833dc8de997fcc9a59637628667e574",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "e4e837ba898c9ee8e40edbe817a59d678ac2c886",
+      "shortSha": "e4e837b",
+      "message": "docs: add docs/README.md",
+      "date": "2026-12-20T22:40:46Z",
+      "url": "https://github.com/denis991/PDFScope/commit/e4e837ba898c9ee8e40edbe817a59d678ac2c886",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "2b587094afde499858a6692d1502f4bbcc7923b4",
+      "shortSha": "2b58709",
+      "message": "docs: add src/.gitkeep",
+      "date": "2026-12-20T22:40:39Z",
+      "url": "https://github.com/denis991/CertScope/commit/2b587094afde499858a6692d1502f4bbcc7923b4",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "cf94714a6bb620795e6124acab64b727c3602514",
+      "shortSha": "cf94714",
+      "message": "docs: add docs/DEVELOPMENT.md",
+      "date": "2026-12-20T22:40:37Z",
+      "url": "https://github.com/denis991/CertScope/commit/cf94714a6bb620795e6124acab64b727c3602514",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "be128265bcb1cd65ec600cebd351e6a485ff2968",
+      "shortSha": "be12826",
+      "message": "docs: add docs/ARCHITECTURE.md",
+      "date": "2026-12-20T22:40:36Z",
+      "url": "https://github.com/denis991/CertScope/commit/be128265bcb1cd65ec600cebd351e6a485ff2968",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "96966062fdecfc2c5be6e67afd35a3429e4ca9fd",
+      "shortSha": "9696606",
+      "message": "docs: add docs/PRODUCT.md",
+      "date": "2026-12-20T22:40:34Z",
+      "url": "https://github.com/denis991/CertScope/commit/96966062fdecfc2c5be6e67afd35a3429e4ca9fd",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "723582a050e743db522a5634bad8d225e12b3345",
+      "shortSha": "723582a",
+      "message": "docs: add docs/README.md",
+      "date": "2026-12-20T22:40:32Z",
+      "url": "https://github.com/denis991/CertScope/commit/723582a050e743db522a5634bad8d225e12b3345",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "eb21260b7a7006e48d25cfb43a92a224197ab28c",
+      "shortSha": "eb21260",
+      "message": "chore: establish source directory",
+      "date": "2026-12-20T22:40:25Z",
+      "url": "https://github.com/denis991/A11yProof/commit/eb21260b7a7006e48d25cfb43a92a224197ab28c",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "7f88ac096a265f77843ed2f0bf0aad883f7a99b5",
+      "shortSha": "7f88ac0",
+      "message": "docs: add docs/DEVELOPMENT.md",
+      "date": "2026-12-20T22:40:05Z",
+      "url": "https://github.com/denis991/A11yProof/commit/7f88ac096a265f77843ed2f0bf0aad883f7a99b5",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "24b616ddf8d80155b3b29704b5de3a3c380e1a98",
+      "shortSha": "24b616d",
+      "message": "docs: add docs/ARCHITECTURE.md",
+      "date": "2026-12-20T22:40:03Z",
+      "url": "https://github.com/denis991/A11yProof/commit/24b616ddf8d80155b3b29704b5de3a3c380e1a98",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "6d198de5995203ba28362bc6eb8bb1b67cb08be8",
+      "shortSha": "6d198de",
+      "message": "docs: add docs/PRODUCT.md",
+      "date": "2026-12-20T22:40:01Z",
+      "url": "https://github.com/denis991/A11yProof/commit/6d198de5995203ba28362bc6eb8bb1b67cb08be8",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "5e6e9b4bbb61e21acd66f50014afa6e42ddfd95b",
+      "shortSha": "5e6e9b4",
+      "message": "docs: add docs/README.md",
+      "date": "2026-12-20T22:39:59Z",
+      "url": "https://github.com/denis991/A11yProof/commit/5e6e9b4bbb61e21acd66f50014afa6e42ddfd95b",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "666457cc5b84f5a84d19760a2e93a72e44c52da1",
+      "shortSha": "666457c",
+      "message": "docs: establish A11yProof project overview",
+      "date": "2026-12-20T22:39:58Z",
+      "url": "https://github.com/denis991/A11yProof/commit/666457cc5b84f5a84d19760a2e93a72e44c52da1",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "afa63e272476be1cd23e7a1e9c2f72d05937b0fe",
+      "shortSha": "afa63e2",
+      "message": "docs: add src/.gitkeep",
+      "date": "2026-12-20T22:39:56Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/afa63e272476be1cd23e7a1e9c2f72d05937b0fe",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "87882cd5940b76f9c7d83338c4b4460dd1d73092",
+      "shortSha": "87882cd",
+      "message": "docs: add docs/DEVELOPMENT.md",
+      "date": "2026-12-20T22:39:54Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/87882cd5940b76f9c7d83338c4b4460dd1d73092",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "d1e13f1b910fd02c6e8a44d0188bc564ccb1d2ba",
+      "shortSha": "d1e13f1",
+      "message": "docs: add docs/ARCHITECTURE.md",
+      "date": "2026-12-20T22:39:52Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/d1e13f1b910fd02c6e8a44d0188bc564ccb1d2ba",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "1349960ee48b46c853d6fee72ae4e0c6a9975870",
+      "shortSha": "1349960",
+      "message": "docs: add docs/PRODUCT.md",
+      "date": "2026-12-20T22:39:50Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/1349960ee48b46c853d6fee72ae4e0c6a9975870",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "dddaa67a34ce493b27d6ff4d1a40a14c689af7c3",
+      "shortSha": "dddaa67",
+      "message": "docs: add docs/README.md",
+      "date": "2026-12-20T22:39:48Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/dddaa67a34ce493b27d6ff4d1a40a14c689af7c3",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "2a54be8547a7aa97f2869b810545a44fc8c852ab",
+      "shortSha": "2a54be8",
+      "message": "docs: establish SchemaSleuth project overview",
+      "date": "2026-12-20T22:39:46Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/2a54be8547a7aa97f2869b810545a44fc8c852ab",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "c28c7522935fdb03e8b6dfb25ded645a6203aaf0",
+      "shortSha": "c28c752",
+      "message": "docs: add src/.gitkeep",
+      "date": "2026-12-20T22:39:44Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/c28c7522935fdb03e8b6dfb25ded645a6203aaf0",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "13e55bc541b828682266db51a3bbe025b6c16038",
+      "shortSha": "13e55bc",
+      "message": "docs: add docs/DEVELOPMENT.md",
+      "date": "2026-12-20T22:39:43Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/13e55bc541b828682266db51a3bbe025b6c16038",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "a143c4fe7757713726df9ec677ef971b78b0d1bb",
+      "shortSha": "a143c4f",
+      "message": "docs: add docs/ARCHITECTURE.md",
+      "date": "2026-12-20T22:39:41Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/a143c4fe7757713726df9ec677ef971b78b0d1bb",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "0ec7c9a52bb041441fa5e553d250d69a01de0b1e",
+      "shortSha": "0ec7c9a",
+      "message": "docs: add docs/PRODUCT.md",
+      "date": "2026-12-20T22:39:39Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/0ec7c9a52bb041441fa5e553d250d69a01de0b1e",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "28c23f3ee660a51b63767a634f069be59de59c1d",
+      "shortSha": "28c23f3",
+      "message": "docs: add docs/README.md",
+      "date": "2026-12-20T22:39:37Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/28c23f3ee660a51b63767a634f069be59de59c1d",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "2dca21b6de208103d39254fc4d9499a5ac09751e",
+      "shortSha": "2dca21b",
+      "message": "docs: establish ReplayForge project overview",
+      "date": "2026-12-20T22:39:35Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/2dca21b6de208103d39254fc4d9499a5ac09751e",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "8b071b4a2fd14a30284846e42aed55c212bc82fa",
+      "shortSha": "8b071b4",
+      "message": "Initial commit",
+      "date": "2026-12-20T22:38:03Z",
+      "url": "https://github.com/denis991/PDFScope/commit/8b071b4a2fd14a30284846e42aed55c212bc82fa",
+      "repository": "PDFScope",
+      "repositoryUrl": "https://github.com/denis991/PDFScope"
+    },
+    {
+      "sha": "5401e1ca2994cd8e21654c207769ea9dc2f51c61",
+      "shortSha": "5401e1c",
+      "message": "Initial commit",
+      "date": "2026-12-20T22:37:40Z",
+      "url": "https://github.com/denis991/CertScope/commit/5401e1ca2994cd8e21654c207769ea9dc2f51c61",
+      "repository": "CertScope",
+      "repositoryUrl": "https://github.com/denis991/CertScope"
+    },
+    {
+      "sha": "db62ffd6aa1cebd3caccd78c086e88e80ba55b7b",
+      "shortSha": "db62ffd",
+      "message": "Initial commit",
+      "date": "2026-12-20T22:37:14Z",
+      "url": "https://github.com/denis991/A11yProof/commit/db62ffd6aa1cebd3caccd78c086e88e80ba55b7b",
+      "repository": "A11yProof",
+      "repositoryUrl": "https://github.com/denis991/A11yProof"
+    },
+    {
+      "sha": "bc07576f95a493dfb92caa11ed17ce51487d6685",
+      "shortSha": "bc07576",
+      "message": "Initial commit",
+      "date": "2026-12-20T22:36:51Z",
+      "url": "https://github.com/denis991/SchemaSleuth/commit/bc07576f95a493dfb92caa11ed17ce51487d6685",
+      "repository": "SchemaSleuth",
+      "repositoryUrl": "https://github.com/denis991/SchemaSleuth"
+    },
+    {
+      "sha": "0305772b7b6ce1513aab18ee8d974d14d2366836",
+      "shortSha": "0305772",
+      "message": "Initial commit",
+      "date": "2026-12-20T22:36:29Z",
+      "url": "https://github.com/denis991/ReplayForge/commit/0305772b7b6ce1513aab18ee8d974d14d2366836",
+      "repository": "ReplayForge",
+      "repositoryUrl": "https://github.com/denis991/ReplayForge"
+    },
+    {
+      "sha": "80a19cd1d908baaf26a7819e8c8419079607b20f",
+      "shortSha": "80a19cd",
+      "message": "docs: document DigitRoller behavior and audit baseline",
+      "date": "2026-12-20T22:30:00Z",
+      "url": "https://github.com/denis991/DigitRoller/commit/80a19cd1d908baaf26a7819e8c8419079607b20f",
+      "repository": "DigitRoller",
+      "repositoryUrl": "https://github.com/denis991/DigitRoller"
+    },
     {
       "sha": "b1f87e7e5c755f67bde82f5c4bc159e5916774c7",
       "shortSha": "b1f87e7",
@@ -2865,10 +3524,21 @@
       },
       {
         "date": "2026-12-20",
-        "total": 9,
+        "total": 70,
         "byRepository": {
+          "PDFScope": 12,
+          "CertScope": 12,
+          "A11yProof": 12,
+          "SchemaSleuth": 12,
+          "ReplayForge": 12,
+          "DigitRoller": 1,
           "denis991": 9
         }
+      },
+      {
+        "date": "2026-12-21",
+        "total": 0,
+        "byRepository": {}
       }
     ],
     "monthly": [
@@ -2876,157 +3546,256 @@
         "month": "2025-08",
         "total": 5,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 3,
-          "MarkMirror": 2
+          "MarkMirror": 2,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2025-09",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2025-10",
         "total": 2,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 2,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2025-11",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2025-12",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-01",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-02",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-03",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-04",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-05",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-06",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-07",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-08",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-09",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-10",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-11",
         "total": 0,
         "byRepository": {
+          "A11yProof": 0,
+          "CertScope": 0,
           "denis991": 0,
           "DigitRoller": 0,
-          "MarkMirror": 0
+          "MarkMirror": 0,
+          "PDFScope": 0,
+          "ReplayForge": 0,
+          "SchemaSleuth": 0
         }
       },
       {
         "month": "2026-12",
-        "total": 18,
+        "total": 79,
         "byRepository": {
+          "A11yProof": 12,
+          "CertScope": 12,
           "denis991": 18,
-          "DigitRoller": 0,
-          "MarkMirror": 0
+          "DigitRoller": 1,
+          "MarkMirror": 0,
+          "PDFScope": 12,
+          "ReplayForge": 12,
+          "SchemaSleuth": 12
         }
       }
     ],
     "byRepository": [
+      {
+        "repository": "A11yProof",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:37:14Z",
+        "lastCommitAt": "2026-12-20T22:54:23Z",
+        "activeDays": 1
+      },
+      {
+        "repository": "CertScope",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:37:40Z",
+        "lastCommitAt": "2026-12-20T22:54:24Z",
+        "activeDays": 1
+      },
       {
         "repository": "denis991",
         "commits": 20,
@@ -3036,10 +3805,10 @@
       },
       {
         "repository": "DigitRoller",
-        "commits": 3,
+        "commits": 4,
         "firstCommitAt": "2025-08-11T17:31:53Z",
-        "lastCommitAt": "2025-08-11T18:14:54Z",
-        "activeDays": 1
+        "lastCommitAt": "2026-12-20T22:30:00Z",
+        "activeDays": 2
       },
       {
         "repository": "MarkMirror",
@@ -3047,11 +3816,32 @@
         "firstCommitAt": "2025-08-12T14:29:56Z",
         "lastCommitAt": "2025-08-12T14:31:29Z",
         "activeDays": 1
+      },
+      {
+        "repository": "PDFScope",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:38:03Z",
+        "lastCommitAt": "2026-12-20T22:54:27Z",
+        "activeDays": 1
+      },
+      {
+        "repository": "ReplayForge",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:36:29Z",
+        "lastCommitAt": "2026-12-20T22:54:19Z",
+        "activeDays": 1
+      },
+      {
+        "repository": "SchemaSleuth",
+        "commits": 12,
+        "firstCommitAt": "2026-12-20T22:36:51Z",
+        "lastCommitAt": "2026-12-20T22:54:21Z",
+        "activeDays": 1
       }
     ],
     "coverage": {
       "from": "2025-08-11",
-      "to": "2026-12-20",
+      "to": "2026-12-21",
       "commitLimitPerRepository": 1000,
       "zeroActivityDaysIncluded": true
     }
