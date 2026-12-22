@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-22T12:02:11.073Z",
+  "generatedAt": "2026-12-22T12:03:10.681Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
     "repositorySelection": "owned, non-fork, non-archived public repositories",
     "languageMetric": "GitHub Linguist byte counts aggregated across selected repositories; not a measure of proficiency or time spent.",
-    "commitMetric": "Commits attributed by GitHub to the account's verified identity; up to 1,000 recent matches per repository.",
+    "commitMetric": "Commits attributed by GitHub to the account's verified identity; up to 1,000 recent matches per repository, excluding the exact automated profile-refresh commit subject.",
     "commitLimit": "Commits whose author email is not linked to this GitHub account may be omitted.",
-    "automation": "Profile refresh bot commits are excluded from the authored commit feed."
+    "automation": "The owner-authored scheduled snapshot-refresh commit, labelled [automated], is excluded from the authored engineering feed."
   },
   "account": {
     "login": "denis991",
@@ -26,7 +26,7 @@
     "forks": 0,
     "openItems": 0,
     "languageBytes": 337709,
-    "authoredCommits": 102,
+    "authoredCommits": 103,
     "activeCommitDays": 6
   },
   "repositories": [
@@ -74,13 +74,13 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:37Z",
+      "pushedAt": "2026-12-22T12:02:55Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "denis991",
-        "commits": 22,
+        "commits": 23,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-22T12:01:36Z",
+        "lastCommitAt": "2026-12-22T12:02:51Z",
         "activeDays": 4
       }
     },
@@ -250,6 +250,15 @@
     }
   ],
   "commits": [
+    {
+      "sha": "d4d293c572dd8c2e36936d00cb407da151f0596d",
+      "shortSha": "d4d293c",
+      "message": "fix(profile): exclude automated refresh from engineering activity",
+      "date": "2026-12-22T12:02:51Z",
+      "url": "https://github.com/denis991/denis991/commit/d4d293c572dd8c2e36936d00cb407da151f0596d",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
     {
       "sha": "12ca40a046dded63b7a0bab7bd40e8d2a48b97dd",
       "shortSha": "12ca40a",
@@ -3686,16 +3695,16 @@
       },
       {
         "date": "2026-12-22",
-        "total": 16,
+        "total": 17,
         "byRepository": {
+          "denis991": 3,
           "PDFScope": 2,
           "CertScope": 2,
           "A11yProof": 2,
           "SchemaSleuth": 2,
           "ReplayForge": 2,
           "DigitRoller": 2,
-          "MarkMirror": 2,
-          "denis991": 2
+          "MarkMirror": 2
         }
       }
     ],
@@ -3926,11 +3935,11 @@
       },
       {
         "month": "2026-12",
-        "total": 95,
+        "total": 96,
         "byRepository": {
           "A11yProof": 14,
           "CertScope": 14,
-          "denis991": 20,
+          "denis991": 21,
           "DigitRoller": 3,
           "MarkMirror": 2,
           "PDFScope": 14,
@@ -3956,9 +3965,9 @@
       },
       {
         "repository": "denis991",
-        "commits": 22,
+        "commits": 23,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-22T12:01:36Z",
+        "lastCommitAt": "2026-12-22T12:02:51Z",
         "activeDays": 4
       },
       {
