@@ -61,8 +61,8 @@ The dashboard is an evidence view, not a score for skill or productivity. Every 
 
 The existing workflow is the source of truth for the daily chart refresh:
 
-- Runs on the default `main` branch and supports manual dispatch.
-- The commit is authored as `deniska` using the GitHub account's linked noreply identity.
+- Runs daily at **09:17 Europe/Madrid** on the default `main` branch and supports manual dispatch. The workflow uses a timezone-aware schedule so the local target stays stable across daylight-saving changes.
+- The commit is authored as `deniska` using the GitHub account's linked noreply identity (`225930021+denis991@users.noreply.github.com`).
 - Commit message: `chore(profile): refresh dashboard dataset [automated]`.
 - It publishes only a validated, changed dataset. The daily activity series advances its date coverage, so a new day creates a real snapshot change even when no new authored work occurred.
 - Such a commit can appear on the GitHub contribution graph when it satisfies GitHub's contribution rules. It is automated data maintenance, not a claim of manual product development.
