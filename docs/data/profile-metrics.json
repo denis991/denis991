@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-22T12:03:10.681Z",
+  "generatedAt": "2026-12-22T12:05:08.193Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
@@ -26,7 +26,7 @@
     "forks": 0,
     "openItems": 0,
     "languageBytes": 337709,
-    "authoredCommits": 103,
+    "authoredCommits": 104,
     "activeCommitDays": 6
   },
   "repositories": [
@@ -74,13 +74,13 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-22T12:02:55Z",
+      "pushedAt": "2026-12-22T12:04:37Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "denis991",
-        "commits": 23,
+        "commits": 24,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-22T12:02:51Z",
+        "lastCommitAt": "2026-12-22T12:04:37Z",
         "activeDays": 4
       }
     },
@@ -250,6 +250,15 @@
     }
   ],
   "commits": [
+    {
+      "sha": "76c6f9b0564b947e74de0af615135d44c2dcb576",
+      "shortSha": "76c6f9b",
+      "message": "docs: document local profile refresh schedule",
+      "date": "2026-12-22T12:04:37Z",
+      "url": "https://github.com/denis991/denis991/commit/76c6f9b0564b947e74de0af615135d44c2dcb576",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
     {
       "sha": "d4d293c572dd8c2e36936d00cb407da151f0596d",
       "shortSha": "d4d293c",
@@ -3695,9 +3704,9 @@
       },
       {
         "date": "2026-12-22",
-        "total": 17,
+        "total": 18,
         "byRepository": {
-          "denis991": 3,
+          "denis991": 4,
           "PDFScope": 2,
           "CertScope": 2,
           "A11yProof": 2,
@@ -3935,11 +3944,11 @@
       },
       {
         "month": "2026-12",
-        "total": 96,
+        "total": 97,
         "byRepository": {
           "A11yProof": 14,
           "CertScope": 14,
-          "denis991": 21,
+          "denis991": 22,
           "DigitRoller": 3,
           "MarkMirror": 2,
           "PDFScope": 14,
@@ -3965,9 +3974,9 @@
       },
       {
         "repository": "denis991",
-        "commits": 23,
+        "commits": 24,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-22T12:02:51Z",
+        "lastCommitAt": "2026-12-22T12:04:37Z",
         "activeDays": 4
       },
       {
