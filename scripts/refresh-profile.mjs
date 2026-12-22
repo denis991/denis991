@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { buildActivity, deduplicateCommits } from "./profile-metrics-core.mjs";
+import { buildActivity, deduplicateCommits, isProfileRefreshCommit } from "./profile-metrics-core.mjs";
 
 const owner = process.env.PROFILE_OWNER || "denis991";
 const token = process.env.GITHUB_TOKEN;
@@ -61,16 +61,16 @@ const commitGroups = await Promise.all(owned.map(async repository => {
   })) };
 }));
 const commitHistoryCappedRepositories = commitGroups.filter(group => group.cappedAtApiLimit).map(group => group.repository);
-const commits = deduplicateCommits(commitGroups.flatMap(group => group.commits).filter(item => item.date)).sort((left, right) => new Date(right.date) - new Date(left.date));
+const commits = deduplicateCommits(commitGroups.flatMap(group => group.commits).filter(item => item.date && !isProfileRefreshCommit(item.message))).sort((left, right) => new Date(right.date) - new Date(left.date));
 const { byRepository, daily, monthly } = buildActivity(commits, owned, new Date());
 const snapshot={
  schemaVersion:3,source:"GitHub REST API",generatedAt:new Date().toISOString(),
  scope:{
   account:owner,visibility:"public",repositorySelection:"owned, non-fork, non-archived public repositories",
   languageMetric:"GitHub Linguist byte counts aggregated across selected repositories; not a measure of proficiency or time spent.",
-  commitMetric:"Commits attributed by GitHub to the account's verified identity; up to 1,000 recent matches per repository.",
+  commitMetric:"Commits attributed by GitHub to the account's verified identity; up to 1,000 recent matches per repository, excluding the exact automated profile-refresh commit subject.",
   commitLimit:"Commits whose author email is not linked to this GitHub account may be omitted.",
-  automation:"Profile refresh bot commits are excluded from the authored commit feed."
+  automation:"The owner-authored scheduled snapshot-refresh commit, labelled [automated], is excluded from the authored engineering feed."
  },
  account:{login:profile.login,name:profile.name,avatarUrl:profile.avatar_url,profileUrl:profile.html_url,publicRepositories:profile.public_repos,followers:profile.followers,following:profile.following},
  totals:{repositories:owned.length,stars:owned.reduce((s,r)=>s+r.stars,0),forks:owned.reduce((s,r)=>s+r.forks,0),openItems:owned.reduce((s,r)=>s+r.openItems,0),languageBytes:bytes,authoredCommits:commits.length,activeCommitDays:daily.filter(d=>d.total>0).length},

@@ -6,7 +6,8 @@ on:
     paths-ignore:
       - "docs/data/profile-metrics.json"
   schedule:
-    - cron: "17 8 * * *"
+    - cron: "17 9 * * *"
+      timezone: "Europe/Madrid"
   workflow_dispatch:
 
 permissions:

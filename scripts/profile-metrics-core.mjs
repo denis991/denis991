@@ -51,3 +51,14 @@ export function commitsToCsv(commits) {
   const quote = value => '"' + String(value ?? "").replace(/"/g, '""') + '"';
   return [columns.join(","), ...commits.map(commit => columns.map(key => quote(commit[key])).join(","))].join("\r\n");
 }
+
+const PROFILE_REFRESH_COMMIT_SUBJECT = "chore(profile): refresh dashboard dataset [automated]";
+
+/**
+ * Identifies the scheduled profile snapshot commit so it is not shown as
+ * authored product-engineering activity in the portfolio dashboard.
+ */
+export function isProfileRefreshCommit(message) {
+  const subject = String(message ?? "").split("\n", 1)[0].trim();
+  return subject === PROFILE_REFRESH_COMMIT_SUBJECT;
+}

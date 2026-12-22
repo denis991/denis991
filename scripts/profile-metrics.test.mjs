@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildActivity, commitsToCsv, deduplicateCommits } from "./profile-metrics-core.mjs";
+import { buildActivity, commitsToCsv, deduplicateCommits, isProfileRefreshCommit } from "./profile-metrics-core.mjs";
 
 const repositories = [{ name: "alpha" }, { name: "beta" }];
 const commit = (repository, sha, date, message = "change") => ({ repository, sha, date, message, url: "https://example.test/" + sha });
@@ -38,4 +38,16 @@ test("escapes quotes in CSV cells", () => {
   const csv = commitsToCsv([commit("alpha", "abc", "2026-01-01T00:00:00Z", 'say "hello"')]);
   assert.match(csv, /"say ""hello"""/);
   assert.match(csv, /repository,sha,date,message,url/);
+});
+ 
+test("identifies the exact owner-authored automated profile refresh commit", () => {
+  assert.equal(isProfileRefreshCommit("chore(profile): refresh dashboard dataset [automated]"), true);
+  assert.equal(isProfileRefreshCommit("chore(profile): refresh dashboard dataset [automated]\n\nDaily snapshot update"), true);
+});
+
+test("does not exclude normal engineering commits that mention profile data", () => {
+  assert.equal(isProfileRefreshCommit("fix(profile): correct repository filter"), false);
+  assert.equal(isProfileRefreshCommit("chore(profile): refresh dashboard dataset"), false);
+  assert.equal(isProfileRefreshCommit("docs: explain chore(profile): refresh dashboard dataset [automated]"), false);
+  assert.equal(isProfileRefreshCommit(undefined), false);
 });
