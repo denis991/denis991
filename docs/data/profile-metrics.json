@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "GitHub REST API",
-  "generatedAt": "2026-12-30T16:41:48.365Z",
+  "generatedAt": "2026-12-31T00:26:08.656Z",
   "scope": {
     "account": "denis991",
     "visibility": "public",
@@ -24,10 +24,10 @@
     "repositories": 8,
     "stars": 0,
     "forks": 0,
-    "openItems": 1,
+    "openItems": 8,
     "languageBytes": 339105,
-    "authoredCommits": 104,
-    "activeCommitDays": 6
+    "authoredCommits": 107,
+    "activeCommitDays": 7
   },
   "repositories": [
     {
@@ -37,8 +37,8 @@
       "language": null,
       "stars": 0,
       "forks": 0,
-      "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:51Z",
+      "openItems": 1,
+      "pushedAt": "2026-12-31T00:17:16Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "A11yProof",
@@ -55,8 +55,8 @@
       "language": null,
       "stars": 0,
       "forks": 0,
-      "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:53Z",
+      "openItems": 1,
+      "pushedAt": "2026-12-31T00:20:23Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "CertScope",
@@ -74,14 +74,14 @@
       "stars": 0,
       "forks": 0,
       "openItems": 0,
-      "pushedAt": "2026-12-29T16:34:46Z",
+      "pushedAt": "2026-12-31T00:25:56Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "denis991",
-        "commits": 24,
+        "commits": 27,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-22T12:04:37Z",
-        "activeDays": 4
+        "lastCommitAt": "2026-12-31T00:25:54Z",
+        "activeDays": 5
       }
     },
     {
@@ -91,8 +91,8 @@
       "language": "HTML",
       "stars": 0,
       "forks": 0,
-      "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:41Z",
+      "openItems": 1,
+      "pushedAt": "2026-12-31T00:23:46Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "DigitRoller",
@@ -109,8 +109,8 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "openItems": 1,
-      "pushedAt": "2026-12-25T07:43:52Z",
+      "openItems": 2,
+      "pushedAt": "2026-12-31T00:24:08Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "MarkMirror",
@@ -127,8 +127,8 @@
       "language": null,
       "stars": 0,
       "forks": 0,
-      "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:55Z",
+      "openItems": 1,
+      "pushedAt": "2026-12-31T00:20:32Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "PDFScope",
@@ -145,8 +145,8 @@
       "language": null,
       "stars": 0,
       "forks": 0,
-      "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:43Z",
+      "openItems": 1,
+      "pushedAt": "2026-12-31T00:16:42Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "ReplayForge",
@@ -163,8 +163,8 @@
       "language": null,
       "stars": 0,
       "forks": 0,
-      "openItems": 0,
-      "pushedAt": "2026-12-22T12:01:45Z",
+      "openItems": 1,
+      "pushedAt": "2026-12-31T00:17:02Z",
       "defaultBranch": "main",
       "activity": {
         "repository": "SchemaSleuth",
@@ -250,6 +250,33 @@
     }
   ],
   "commits": [
+    {
+      "sha": "48a6bc06ee25de0d7f2ee13e4915748a8dfc8c49",
+      "shortSha": "48a6bc0",
+      "message": "test(profile): correct formula-prefix CSV fixtures",
+      "date": "2026-12-31T00:25:54Z",
+      "url": "https://github.com/denis991/denis991/commit/48a6bc06ee25de0d7f2ee13e4915748a8dfc8c49",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "17c88e61164395dacbf487fcfad02cb18ee86603",
+      "shortSha": "17c88e6",
+      "message": "ci(profile): add pinned Node metrics validation workflow",
+      "date": "2026-12-31T00:25:23Z",
+      "url": "https://github.com/denis991/denis991/commit/17c88e61164395dacbf487fcfad02cb18ee86603",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
+    {
+      "sha": "c0d7c95e1564a0f64ac670a27acd0ad9bb600de3",
+      "shortSha": "c0d7c95",
+      "message": "fix(profile): neutralize formula injection in CSV export",
+      "date": "2026-12-31T00:24:42Z",
+      "url": "https://github.com/denis991/denis991/commit/c0d7c95e1564a0f64ac670a27acd0ad9bb600de3",
+      "repository": "denis991",
+      "repositoryUrl": "https://github.com/denis991/denis991"
+    },
     {
       "sha": "76c6f9b0564b947e74de0af615135d44c2dcb576",
       "shortSha": "76c6f9b",
@@ -3755,6 +3782,13 @@
         "date": "2026-12-30",
         "total": 0,
         "byRepository": {}
+      },
+      {
+        "date": "2026-12-31",
+        "total": 3,
+        "byRepository": {
+          "denis991": 3
+        }
       }
     ],
     "monthly": [
@@ -3984,11 +4018,11 @@
       },
       {
         "month": "2026-12",
-        "total": 97,
+        "total": 100,
         "byRepository": {
           "A11yProof": 14,
           "CertScope": 14,
-          "denis991": 22,
+          "denis991": 25,
           "DigitRoller": 3,
           "MarkMirror": 2,
           "PDFScope": 14,
@@ -4014,10 +4048,10 @@
       },
       {
         "repository": "denis991",
-        "commits": 24,
+        "commits": 27,
         "firstCommitAt": "2025-10-09T11:39:33Z",
-        "lastCommitAt": "2026-12-22T12:04:37Z",
-        "activeDays": 4
+        "lastCommitAt": "2026-12-31T00:25:54Z",
+        "activeDays": 5
       },
       {
         "repository": "DigitRoller",
@@ -4057,7 +4091,7 @@
     ],
     "coverage": {
       "from": "2025-08-11",
-      "to": "2026-12-30",
+      "to": "2026-12-31",
       "commitLimitPerRepository": 1000,
       "zeroActivityDaysIncluded": true
     }
