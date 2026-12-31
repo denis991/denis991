@@ -1,0 +1,27 @@
+name: Profile metrics CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+      - name: Run unit tests
+        run: node --test scripts/profile-metrics.test.mjs
+      - name: Check collector and validator syntax
+        run: |
+          node --check scripts/profile-metrics-core.mjs
+          node --check scripts/refresh-profile.mjs
+          node --check scripts/validate-profile-metrics.mjs
+      - name: Validate committed metrics snapshot
+        run: node scripts/validate-profile-metrics.mjs
