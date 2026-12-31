@@ -81,7 +81,7 @@ test("handles large histories without spreading all timestamps into Math.min", (
 });
 
 test("neutralizes spreadsheet formula prefixes in exported untrusted cells", () => {
-  for (const value of ["=1+1", "+SUM(A1:A2)", "-1+2", "@SUM(A1)", " =1+1", "\\t=1+1", "\\r@cmd"]) {
+  for (const value of ["=1+1", "+SUM(A1:A2)", "-1+2", "@SUM(A1)", " =1+1", "\t=1+1", "\r@cmd"]) {
     assert.equal(neutralizeSpreadsheetFormula(value), "'" + value);
   }
   assert.equal(neutralizeSpreadsheetFormula("safe message"), "safe message");
@@ -91,6 +91,6 @@ test("CSV escaping and formula neutralization compose without breaking commas, q
   const csv = commitsToCsv([
     commit("alpha", "a", "2026-01-01T00:00:00Z", '  =HYPERLINK("https://evil.test","open"),\nnext line')
   ]);
-  assert.match(csv, /"  '=HYPERLINK\(""https:\/\/evil\.test"",""open""\),\r?\nnext line"/);
+  assert.match(csv, /"'  =HYPERLINK\(""https:\/\/evil\.test"",""open""\),\r?\nnext line"/);
   assert.match(csv, /\r\n/);
 });
