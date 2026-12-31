@@ -28,3 +28,7 @@
 - A failed request aborts the run before the JSON snapshot is written.
 - Unit tests cover deduplication, UTC boundaries, zero-activity days, month boundaries and empty histories.
 - The validator reconciles commit ledger counts against daily, monthly and per-repository aggregates before the workflow can commit.
+## CSV export safety
+- Exported CSV cells are quoted and escaped according to CSV rules.
+- Untrusted cells whose first non-whitespace/control character is `=`, `+`, `-`, or `@` are prefixed with an apostrophe to reduce spreadsheet formula-injection risk.
+- This is a defensive CSV export measure; users should still review untrusted files before opening them in spreadsheet software.
